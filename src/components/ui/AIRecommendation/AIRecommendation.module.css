@@ -1,0 +1,29 @@
+.container {
+
+display:flex;
+
+flex-direction:column;
+
+gap:var(--space-md);
+
+}
+
+
+
+.container p {
+
+color:var(--color-muted);
+
+line-height:1.6;
+
+}
+
+
+
+.container strong {
+
+color:var(--color-primary);
+
+font-size:20px;
+
+}

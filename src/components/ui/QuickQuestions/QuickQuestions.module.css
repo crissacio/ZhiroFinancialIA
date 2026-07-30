@@ -1,0 +1,33 @@
+.container {
+
+  display: flex;
+
+  gap: var(--space-sm);
+
+  flex-wrap: wrap;
+
+}
+
+
+.container button {
+
+  padding: .75rem 1rem;
+
+  border-radius: var(--radius-md);
+
+  border: 1px solid #e2e8f0;
+
+  background: var(--color-surface);
+
+  color: var(--color-text);
+
+  cursor: pointer;
+
+}
+
+
+.container button:hover {
+
+  border-color: var(--color-primary);
+
+}

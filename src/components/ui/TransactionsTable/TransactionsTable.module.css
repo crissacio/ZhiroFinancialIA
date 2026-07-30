@@ -1,0 +1,54 @@
+.container {
+  width: 100%;
+
+  overflow-x: auto;
+}
+
+
+table {
+
+  width: 100%;
+
+  border-collapse: collapse;
+
+}
+
+
+th {
+
+  text-align: left;
+
+  padding: 1rem;
+
+  color: var(--color-muted);
+
+  font-size: .9rem;
+
+}
+
+
+td {
+
+  padding: 1rem;
+
+  border-top: 1px solid #e2e8f0;
+
+}
+
+
+.income {
+
+  color: #16a34a;
+
+  font-weight: 600;
+
+}
+
+
+.expense {
+
+  color: #dc2626;
+
+  font-weight: 600;
+
+}

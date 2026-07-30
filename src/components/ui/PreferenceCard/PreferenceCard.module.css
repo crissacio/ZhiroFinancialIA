@@ -1,0 +1,20 @@
+.container {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: var(--space-md);
+
+}
+
+
+.container select {
+
+  padding: .75rem;
+
+  border-radius: 8px;
+
+  border: 1px solid #e2e8f0;
+
+}

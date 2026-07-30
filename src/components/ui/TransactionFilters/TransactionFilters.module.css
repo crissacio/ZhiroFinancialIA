@@ -1,0 +1,34 @@
+.container {
+
+  display: flex;
+
+  gap: var(--space-md);
+
+  margin: var(--space-lg) 0;
+
+}
+
+
+.container input,
+.container select {
+
+  padding: .75rem 1rem;
+
+  border-radius: 8px;
+
+  border: 1px solid #e2e8f0;
+
+  background: white;
+
+}
+
+
+@media(max-width:640px){
+
+  .container {
+
+    flex-direction: column;
+
+  }
+
+}

@@ -1,0 +1,63 @@
+.header {
+  padding: var(--space-lg);
+
+  border-bottom: 1px solid #e2e8f0;
+
+  background: var(--color-surface);
+
+  display: flex;
+
+  align-items: center;
+
+  gap: var(--space-md);
+}
+
+
+
+.menu {
+  display: flex;
+
+  align-items: center;
+}
+
+
+
+.header h2 {
+  margin: 0;
+
+  font-size: 1.5rem;
+}
+
+
+
+.header p {
+  margin: 0;
+
+  color: var(--color-muted);
+}
+
+
+
+@media(max-width:768px){
+
+  .header {
+
+    padding: var(--space-md);
+
+  }
+
+
+  .header h2 {
+
+    font-size:1.2rem;
+
+  }
+
+
+  .header p {
+
+    font-size:0.9rem;
+
+  }
+
+}

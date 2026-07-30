@@ -1,0 +1,18 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.container h2 {
+  margin: 0;
+}
+
+.container p {
+  color: var(--color-text);
+}
+
+.container span {
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}

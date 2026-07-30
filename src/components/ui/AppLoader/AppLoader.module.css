@@ -1,0 +1,63 @@
+.container {
+
+min-height:100vh;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+gap:var(--space-lg);
+
+background:var(--color-background);
+
+}
+
+
+
+.logo {
+
+font-size:32px;
+
+font-weight:700;
+
+color:var(--color-primary);
+
+}
+
+
+
+.loader {
+
+width:35px;
+
+height:35px;
+
+border-radius:50%;
+
+border:4px solid #e2e8f0;
+
+border-top-color:var(--color-primary);
+
+animation:
+
+spin .8s linear infinite;
+
+}
+
+
+
+@keyframes spin {
+
+
+to {
+
+transform:rotate(360deg);
+
+}
+
+
+}
